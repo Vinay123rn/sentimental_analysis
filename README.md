@@ -9,7 +9,7 @@ Deep learning–based transformer models
 The goal is to compare traditional NLP techniques with modern transformer-based approaches and understand their strengths and limitations.
 This project is beginner-friendly while still demonstrating industry-relevant NLP workflows, making it suitable for recruiters and ML practitioners.
 
-#Objectives
+# Objectives
 
 1)Analyze customer sentiment from textual reviews
 2)Perform exploratory data analysis (EDA) on review ratings
@@ -34,7 +34,7 @@ Preprocessing Steps:
 ->Text cleaning and normalization
 ->Tokenization for NLP processing
 
-#Methodology / Workflow
+# Methodology / Workflow
 1. Data Loading
 Loaded the reviews dataset using pandas
 Performed initial inspection and summary statistics
@@ -62,7 +62,7 @@ Compared sentiment scores against actual review ratings.
 Visualized sentiment polarity distributions.
 Analyzed agreement and disagreement between methods.
 
-#Models & Techniques Used
+# Models & Techniques Used
 VADER (Valence Aware Dictionary and sEntiment Reasoner)
 ->Lightweight, rule-based sentiment analyzer
 ->Well-suited for short text and social media-style language
@@ -73,7 +73,7 @@ Transformer-based Sentiment Model
 ->Captures contextual meaning and semantic nuances
 ->Chosen for higher accuracy and robustness on complex text
 
-#Results & Evaluation
+# Results & Evaluation
 
 ->VADER performs well on clear positive/negative reviews
 ->Transformer-based model shows better performance on:
@@ -98,14 +98,14 @@ transformers (Hugging Face)
 PyTorch
 Environment: Jupyter Notebook
 
-#Key Learnings
+# Key Learnings
 
 Hands-on experience with lexicon-based vs deep learning NLP models
 Learned how transformer models capture contextual sentiment
 Improved skills in text preprocessing and NLP visualization
 Gained experience evaluating NLP models against real-world labels
 
-#How to Run the Project
+# How to Run the Project
 # Clone the repository
 git clone https://github.com/your-username/sentiment-analysis-reviews.git
 
@@ -118,7 +118,7 @@ pip install -r requirements.txt
 # Run the notebook
 jupyter notebook sentiment_analysis.ipynb
 
-#Future Improvements
+# Future Improvements
 
 Fine-tune the transformer model on the review dataset
 Add sentiment classification metrics (accuracy, F1-score)
